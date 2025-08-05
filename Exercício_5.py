@@ -33,10 +33,8 @@ def introducao():
         else:
             print('RESPOSTA INVÁLIDA!!!')
     
-
-
-data = datetime.datetime.now()
 lista = '20250729\\presencas.txt'
 with open(lista, 'a') as aruivo:
+    data = datetime.datetime.now()
     aruivo.write('\n\n=== Lista de Preença ===\n\n')
 introducao()
